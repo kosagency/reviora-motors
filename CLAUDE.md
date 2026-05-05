@@ -7,18 +7,25 @@
 - Slogan actuel : "Entreprise de véhicules motorisés — Uniquement sur rendez-vous"
 - Appel client prévu le 06/05/2025 à 09h30 — objectifs précis à définir après cet appel
 
-## Objectifs du site (à confirmer après appel client)
-Le type exact de site n'est pas encore défini. Les options envisagées sont :
-- Landing page one-scroll percutante
-- Site vitrine multi-sections
-- Site e-commerce avec fiches véhicules et prise de rendez-vous
-→ Le CLAUDE.md sera mis à jour après l'appel du 06/05 à 09h30
+## Objectifs du site — V1 livrée, V2 en cours
+- Type choisi : site vitrine one-page premium, HTML/CSS/JS vanilla
+- V1 livrée : hero plein écran, présentation, galerie grid, contact
+- V2 en cours : refonte visuelle complète, niveau showroom cinématographique
 
-## Ce qu'on construit pour la V1 (ce soir)
-Un site HTML/CSS/JS une seule page avec :
-1. Un hero animé plein écran (style Tesla Cybertruck) — voiture centrale, titre percutant, ambiance cinématographique
-2. Des sections scrollables en dessous : présentation, galerie véhicules, contact
-Objectif : avoir un aperçu impressionnant à montrer au client demain
+## Ce qu'on construit pour la V2
+Objectif : passer du "site vitrine propre" au "site de supercar premium" — le visiteur Instagram doit retrouver exactement l'univers qu'il connaît.
+
+### Changements majeurs V1 → V2
+1. **Hero** : la photo plein écran disparaît. La voiture "flotte" dans l'obscurité sur fond noir pur, comme la Tesla Cybertruck (ref: `ref-hero-tesla.webp`). Dégradé radial sous la voiture = sol réfléchissant poli. Specs techniques flottantes aux 4 coins.
+2. **Section véhicules** (ex-galerie grid) : 3 scènes immersives indépendantes, chaque voiture dans son propre espace de noir. Au hover : rotation 3D CSS + annotations techniques flottantes avec lignes dorées.
+3. **Curseur personnalisé** : point doré + cercle lag (désactivé mobile).
+4. **Animations** : GSAP + ScrollTrigger remplace l'IntersectionObserver vanilla.
+5. **Titre hero** : animation lettre par lettre (GSAP stagger).
+
+### Véhicules présentés (V2)
+1. **Porsche 911 Carrera** — 450 CH / 293 KM/H / 3.9s 0-100
+2. **Ford Mustang Shelby GT500** — 760 CH / 290 KM/H / 3.3s 0-100
+3. **Mercedes-AMG GT** — 585 CH / 310 KM/H / 3.2s 0-100
 
 ## Identité visuelle
 ### Logo
@@ -48,29 +55,33 @@ Objectif : avoir un aperçu impressionnant à montrer au client demain
 ## Stack technique
 - HTML5 / CSS3 / JavaScript vanilla uniquement
 - Pas de framework (pas de React, Vue, etc.)
-- Animations : CSS transitions + JS Intersection Observer pour les effets au scroll
-- Police : Google Fonts (chargement via CDN)
-- Images : placeholders dark/cinématographiques en attendant les vraies photos du client
+- **Animations V2 : GSAP 3.12 + ScrollTrigger** (CDN cdnjs) — remplace l'IntersectionObserver vanilla
+- Police : Google Fonts (chargement via CDN) — Rajdhani + Inter
+- Images : URLs Unsplash directes (voitures sport sur fond sombre) en attendant photos client
 - Responsive : mobile-first
 
 ## Structure des fichiers
 ```
 Projet Reviora Motors/
-├── index.html          # Page unique (toutes les sections)
-├── style.css           # Styles globaux + animations
-├── script.js           # Scroll reveal, navbar, parallax
-├── logo reviora.jpg    # Logo officiel du client (blanc sur fond sombre)
+├── index.html               # Page unique (toutes les sections)
+├── style.css                # Styles globaux + animations
+├── script.js                # GSAP animations, curseur, scroll
+├── logo reviora.jpg         # Logo officiel du client (blanc sur fond sombre)
+├── ref-hero-tesla.webp      # Référence ambiance hero (Tesla Cybertruck)
+├── ref-style-maxcolor.webp  # Référence profondeur / dégradé sous voiture
+├── ref-site-luxury-rental.webp  # Référence structure layout
+├── ref-instagram-reviora.webp   # Référence univers visuel client
 └── CLAUDE.md
 ```
 - Le logo `logo reviora.jpg` est utilisé dans la navbar (fixe en haut) et dans le footer
-- Le fichier est référencé avec son nom exact incluant l'espace : `src="logo reviora.jpg"`
+- Référencé avec son nom exact incluant l'espace : `src="logo reviora.jpg"`
 
-## Sections de la V1
-1. HERO — Plein écran, voiture centrée, titre "L'EXCELLENCE EN MOUVEMENT" ou similaire, bouton CTA "Découvrir"
-2. PRÉSENTATION — Qui est Reviora Motors, 2-3 phrases, chiffres clés
-3. GALERIE — Grid de véhicules avec hover effect
-4. CONTACT — Formulaire simple + mention "Sur rendez-vous uniquement"
-5. FOOTER — Logo + réseaux sociaux
+## Sections de la V2
+1. **HERO** — Fond noir pur, voiture Porsche 911 flottante centrée (~55% largeur), dégradé radial sol, titre animé lettre par lettre, specs flottantes aux 4 coins, CTA "Découvrir"
+2. **PRÉSENTATION** — Qui est Reviora Motors, 3 stats clés, reveal au scroll
+3. **VÉHICULES** (ex-galerie) — 3 scènes immersives : Porsche 911, Mustang Shelby, Mercedes-AMG GT. Hover = rotation 3D + annotations techniques flottantes dorées
+4. **CONTACT** — Formulaire simple + "Sur rendez-vous uniquement"
+5. **FOOTER** — Logo + réseaux sociaux
 
 ## Règles importantes pour Claude Code
 - Toujours privilegier la qualité visuelle sur la quantité de contenu

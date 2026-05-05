@@ -6,33 +6,66 @@
   <title>REVIORA MOTORS — Véhicules de Sport & Luxe</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
+  <!-- ══════════════════════════════════ NAVBAR ══════════════════════════════════ -->
   <nav class="navbar" id="navbar">
     <a href="#hero" class="nav-logo">
       <img src="logo reviora.jpg" alt="Reviora Motors" class="logo-img">
     </a>
     <ul class="nav-links">
       <li><a href="#presentation">À propos</a></li>
-      <li><a href="#galerie">Véhicules</a></li>
+      <li><a href="#vehicules">Véhicules</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
   <!-- ══════════════════════════════════ HERO ══════════════════════════════════ -->
   <section id="hero" class="hero">
-    <div class="hero-bg" id="heroBg"></div>
-    <div class="hero-overlay"></div>
+
+    <!-- Sol réfléchissant doré -->
+    <div class="hero-glow"></div>
+
+    <!-- Specs flottantes style Tesla — 4 coins -->
+    <div class="hero-spec hero-spec--tl">
+      <span class="spec-value">450</span>
+      <span class="spec-label">CHEVAUX</span>
+    </div>
+    <div class="hero-spec hero-spec--tr">
+      <span class="spec-value">300<span class="spec-unit">+</span></span>
+      <span class="spec-label">KM/H MAX</span>
+    </div>
+    <div class="hero-spec hero-spec--bl">
+      <span class="spec-value">3.9<span class="spec-unit">s</span></span>
+      <span class="spec-label">0–100 KM/H</span>
+    </div>
+    <div class="hero-spec hero-spec--br">
+      <span class="spec-value">RDV</span>
+      <span class="spec-label">UNIQUEMENT</span>
+    </div>
+
+    <!-- Contenu texte centré -->
     <div class="hero-content" id="heroContent">
       <p class="hero-eyebrow">REVIORA MOTORS</p>
-      <h1 class="hero-title">L'EXCELLENCE<br>EN MOUVEMENT</h1>
+      <h1 class="hero-title">
+        <span class="title-line"><span class="char">L</span><span class="char">'</span><span class="char">E</span><span class="char">X</span><span class="char">C</span><span class="char">E</span><span class="char">L</span><span class="char">L</span><span class="char">E</span><span class="char">N</span><span class="char">C</span><span class="char">E</span></span>
+        <span class="title-line"><span class="char">E</span><span class="char">N</span>&nbsp;<span class="char">M</span><span class="char">O</span><span class="char">U</span><span class="char">V</span><span class="char">E</span><span class="char">M</span><span class="char">E</span><span class="char">N</span><span class="char">T</span></span>
+      </h1>
       <p class="hero-sub">Véhicules de sport et de luxe — Uniquement sur rendez-vous</p>
-      <a href="#galerie" class="cta-btn">Découvrir</a>
+      <a href="#vehicules" class="cta-btn">Découvrir</a>
     </div>
+
+    <!-- Voiture flottante dans l'obscurité -->
+    <div class="hero-car-wrap">
+      <img class="hero-car-img"
+        src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1600&q=90"
+        alt="Porsche 911">
+    </div>
+
     <div class="scroll-indicator">
       <span class="scroll-line"></span>
     </div>
@@ -50,16 +83,16 @@
           Nous ne vendons pas des voitures — nous offrons des expériences.
         </p>
       </div>
-      <div class="stats reveal reveal--delay">
-        <div class="stat">
+      <div class="stats">
+        <div class="stat reveal">
           <span class="stat-number">50<span class="stat-plus">+</span></span>
           <span class="stat-label">Véhicules disponibles</span>
         </div>
-        <div class="stat">
+        <div class="stat reveal">
           <span class="stat-number">100<span class="stat-plus">%</span></span>
           <span class="stat-label">Sur mesure</span>
         </div>
-        <div class="stat">
+        <div class="stat reveal">
           <span class="stat-number">RDV</span>
           <span class="stat-label">Uniquement</span>
         </div>
@@ -67,77 +100,147 @@
     </div>
   </section>
 
-  <!-- ════════════════════════════════ GALERIE ══════════════════════════════════ -->
-  <section id="galerie" class="galerie">
+  <!-- ══════════════════════════════ VÉHICULES ═════════════════════════════════ -->
+  <section id="vehicules" class="vehicules">
     <div class="container">
       <div class="reveal">
         <p class="section-label">NOS VÉHICULES</p>
-        <h2 class="section-title">La sélection</h2>
-      </div>
-      <div class="gallery-grid reveal reveal--delay">
-
-        <div class="gallery-item gallery-item--large">
-          <img
-            src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1600&q=85"
-            alt="Porsche 911"
-            loading="lazy"
-          >
-          <div class="gallery-overlay">
-            <span class="car-name">PORSCHE 911</span>
-            <span class="car-type">Sport</span>
-          </div>
-        </div>
-
-        <div class="gallery-item">
-          <img
-            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=85"
-            alt="Porsche GT"
-            loading="lazy"
-          >
-          <div class="gallery-overlay">
-            <span class="car-name">PORSCHE GT</span>
-            <span class="car-type">Sport</span>
-          </div>
-        </div>
-
-        <div class="gallery-item">
-          <img
-            src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900&q=85"
-            alt="BMW M Series"
-            loading="lazy"
-          >
-          <div class="gallery-overlay">
-            <span class="car-name">BMW M SERIES</span>
-            <span class="car-type">Sport</span>
-          </div>
-        </div>
-
-        <div class="gallery-item">
-          <img
-            src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=900&q=85"
-            alt="Mustang Shelby"
-            loading="lazy"
-          >
-          <div class="gallery-overlay">
-            <span class="car-name">MUSTANG SHELBY</span>
-            <span class="car-type">Muscle Car</span>
-          </div>
-        </div>
-
-        <div class="gallery-item">
-          <img
-            src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=900&q=85"
-            alt="Mercedes AMG"
-            loading="lazy"
-          >
-          <div class="gallery-overlay">
-            <span class="car-name">MERCEDES AMG</span>
-            <span class="car-type">Luxe</span>
-          </div>
-        </div>
-
+        <h2 class="section-title">La collection</h2>
       </div>
     </div>
+
+    <!-- ── PORSCHE 911 CARRERA ── -->
+    <div class="vehicle-scene">
+      <div class="vehicle-glow"></div>
+      <div class="vehicle-card">
+        <img class="vehicle-img"
+          src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1400&q=85"
+          alt="Porsche 911 Carrera" loading="lazy">
+
+        <div class="v-anno v-anno--tl">
+          <div class="anno-content anno-content--right">
+            <span class="anno-val">450 CH</span>
+            <span class="anno-key">PUISSANCE</span>
+          </div>
+          <span class="anno-line"></span>
+        </div>
+        <div class="v-anno v-anno--tr">
+          <span class="anno-line anno-line--rev"></span>
+          <div class="anno-content anno-content--left">
+            <span class="anno-val">293 KM/H</span>
+            <span class="anno-key">VITESSE MAX</span>
+          </div>
+        </div>
+        <div class="v-anno v-anno--bl">
+          <div class="anno-content anno-content--right">
+            <span class="anno-val">3.9 S</span>
+            <span class="anno-key">0–100 KM/H</span>
+          </div>
+          <span class="anno-line"></span>
+        </div>
+        <div class="v-anno v-anno--br">
+          <span class="anno-line anno-line--rev"></span>
+          <div class="anno-content anno-content--left">
+            <span class="anno-val">DISPO.</span>
+            <span class="anno-key">SUR RENDEZ-VOUS</span>
+          </div>
+        </div>
+      </div>
+      <div class="vehicle-info">
+        <h3 class="vehicle-name">PORSCHE 911 CARRERA</h3>
+        <p class="vehicle-desc">Icône intemporelle. Moteur flat-6, traction arrière pure.</p>
+        <a href="#contact" class="vehicle-cta">Réserver</a>
+      </div>
+    </div>
+
+    <!-- ── FORD MUSTANG SHELBY GT500 ── -->
+    <div class="vehicle-scene">
+      <div class="vehicle-glow"></div>
+      <div class="vehicle-card">
+        <img class="vehicle-img"
+          src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1400&q=85"
+          alt="Ford Mustang Shelby GT500" loading="lazy">
+
+        <div class="v-anno v-anno--tl">
+          <div class="anno-content anno-content--right">
+            <span class="anno-val">760 CH</span>
+            <span class="anno-key">PUISSANCE</span>
+          </div>
+          <span class="anno-line"></span>
+        </div>
+        <div class="v-anno v-anno--tr">
+          <span class="anno-line anno-line--rev"></span>
+          <div class="anno-content anno-content--left">
+            <span class="anno-val">290 KM/H</span>
+            <span class="anno-key">VITESSE MAX</span>
+          </div>
+        </div>
+        <div class="v-anno v-anno--bl">
+          <div class="anno-content anno-content--right">
+            <span class="anno-val">3.3 S</span>
+            <span class="anno-key">0–100 KM/H</span>
+          </div>
+          <span class="anno-line"></span>
+        </div>
+        <div class="v-anno v-anno--br">
+          <span class="anno-line anno-line--rev"></span>
+          <div class="anno-content anno-content--left">
+            <span class="anno-val">DISPO.</span>
+            <span class="anno-key">SUR RENDEZ-VOUS</span>
+          </div>
+        </div>
+      </div>
+      <div class="vehicle-info">
+        <h3 class="vehicle-name">FORD MUSTANG SHELBY GT500</h3>
+        <p class="vehicle-desc">La brutalité américaine à l'état pur. V8 superchargé 5.2L.</p>
+        <a href="#contact" class="vehicle-cta">Réserver</a>
+      </div>
+    </div>
+
+    <!-- ── MERCEDES-AMG GT ── -->
+    <div class="vehicle-scene">
+      <div class="vehicle-glow"></div>
+      <div class="vehicle-card">
+        <img class="vehicle-img"
+          src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=1400&q=85"
+          alt="Mercedes-AMG GT" loading="lazy">
+
+        <div class="v-anno v-anno--tl">
+          <div class="anno-content anno-content--right">
+            <span class="anno-val">585 CH</span>
+            <span class="anno-key">PUISSANCE</span>
+          </div>
+          <span class="anno-line"></span>
+        </div>
+        <div class="v-anno v-anno--tr">
+          <span class="anno-line anno-line--rev"></span>
+          <div class="anno-content anno-content--left">
+            <span class="anno-val">310 KM/H</span>
+            <span class="anno-key">VITESSE MAX</span>
+          </div>
+        </div>
+        <div class="v-anno v-anno--bl">
+          <div class="anno-content anno-content--right">
+            <span class="anno-val">3.2 S</span>
+            <span class="anno-key">0–100 KM/H</span>
+          </div>
+          <span class="anno-line"></span>
+        </div>
+        <div class="v-anno v-anno--br">
+          <span class="anno-line anno-line--rev"></span>
+          <div class="anno-content anno-content--left">
+            <span class="anno-val">DISPO.</span>
+            <span class="anno-key">SUR RENDEZ-VOUS</span>
+          </div>
+        </div>
+      </div>
+      <div class="vehicle-info">
+        <h3 class="vehicle-name">MERCEDES-AMG GT</h3>
+        <p class="vehicle-desc">Raffinement allemand, performance absolue. V8 biturbo 4.0L.</p>
+        <a href="#contact" class="vehicle-cta">Réserver</a>
+      </div>
+    </div>
+
   </section>
 
   <!-- ════════════════════════════════ CONTACT ══════════════════════════════════ -->
@@ -151,7 +254,7 @@
           Contactez-nous pour organiser votre visite.
         </p>
       </div>
-      <form class="contact-form reveal reveal--delay" onsubmit="handleSubmit(event)">
+      <form class="contact-form reveal" onsubmit="handleSubmit(event)">
         <div class="form-row">
           <input type="text" placeholder="Votre nom" required autocomplete="name">
           <input type="email" placeholder="Votre email" required autocomplete="email">
@@ -178,6 +281,8 @@
     <p class="footer-copy">© 2025 Reviora Motors. Tous droits réservés.</p>
   </footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
