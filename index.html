@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REVIORA MOTORS — Véhicules de Sport & Luxe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="logo reviora.jpg" alt="Reviora Motors" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#presentation">À propos</a></li>
+      <li><a href="#galerie">Véhicules</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════════ HERO ══════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" id="heroContent">
+      <p class="hero-eyebrow">REVIORA MOTORS</p>
+      <h1 class="hero-title">L'EXCELLENCE<br>EN MOUVEMENT</h1>
+      <p class="hero-sub">Véhicules de sport et de luxe — Uniquement sur rendez-vous</p>
+      <a href="#galerie" class="cta-btn">Découvrir</a>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ PRÉSENTATION ═══════════════════════════════ -->
+  <section id="presentation" class="presentation">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">À PROPOS</p>
+        <h2 class="section-title">Une expérience<br>au-delà du commun</h2>
+        <p class="section-text">
+          Reviora Motors sélectionne pour vous les machines les plus remarquables du marché.
+          Chaque véhicule est choisi pour son caractère, sa rareté et l'émotion qu'il procure.
+          Nous ne vendons pas des voitures — nous offrons des expériences.
+        </p>
+      </div>
+      <div class="stats reveal reveal--delay">
+        <div class="stat">
+          <span class="stat-number">50<span class="stat-plus">+</span></span>
+          <span class="stat-label">Véhicules disponibles</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">100<span class="stat-plus">%</span></span>
+          <span class="stat-label">Sur mesure</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">RDV</span>
+          <span class="stat-label">Uniquement</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ GALERIE ══════════════════════════════════ -->
+  <section id="galerie" class="galerie">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">NOS VÉHICULES</p>
+        <h2 class="section-title">La sélection</h2>
+      </div>
+      <div class="gallery-grid reveal reveal--delay">
+
+        <div class="gallery-item gallery-item--large">
+          <img
+            src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1600&q=85"
+            alt="Porsche 911"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="car-name">PORSCHE 911</span>
+            <span class="car-type">Sport</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=85"
+            alt="Porsche GT"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="car-name">PORSCHE GT</span>
+            <span class="car-type">Sport</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900&q=85"
+            alt="BMW M Series"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="car-name">BMW M SERIES</span>
+            <span class="car-type">Sport</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=900&q=85"
+            alt="Mustang Shelby"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="car-name">MUSTANG SHELBY</span>
+            <span class="car-type">Muscle Car</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=900&q=85"
+            alt="Mercedes AMG"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="car-name">MERCEDES AMG</span>
+            <span class="car-type">Luxe</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ CONTACT ══════════════════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">CONTACT</p>
+        <h2 class="section-title">Prendre rendez-vous</h2>
+        <p class="contact-note">
+          Reviora Motors fonctionne exclusivement sur rendez-vous.<br>
+          Contactez-nous pour organiser votre visite.
+        </p>
+      </div>
+      <form class="contact-form reveal reveal--delay" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Votre nom" required autocomplete="name">
+          <input type="email" placeholder="Votre email" required autocomplete="email">
+        </div>
+        <input type="text" placeholder="Véhicule qui vous intéresse">
+        <textarea placeholder="Votre message" rows="5"></textarea>
+        <button type="submit" class="cta-btn">Envoyer la demande</button>
+      </form>
+      <div class="contact-social reveal">
+        <a href="https://instagram.com/revioramotors" target="_blank" rel="noopener">@revioramotors</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="footer">
+    <a href="#hero" class="footer-logo">
+      <img src="logo reviora.jpg" alt="Reviora Motors" class="logo-img logo-img--footer">
+    </a>
+    <p class="footer-tagline">Uniquement sur rendez-vous</p>
+    <div class="footer-links">
+      <a href="https://instagram.com/revioramotors" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p class="footer-copy">© 2025 Reviora Motors. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
